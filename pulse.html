@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>Pulse — see what your Mac is doing · Kiran Bandi</title>
+  <meta name="description" content="Pulse is a free macOS app that explains CPU, memory, disk and network speed in plain English, with a menu bar readout and desktop widgets. Installs with one command." />
+  <link rel="canonical" href="https://kiranbandi.in/pulse.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kiranbandi.in/pulse.html" />
+  <meta property="og:title" content="Pulse — see what your Mac is doing" />
+  <meta property="og:description" content="A friendlier Activity Monitor for macOS. Plain-English health, live network speed, a menu bar readout and desktop widgets. Installs with one command." />
+  <meta property="og:image" content="https://kiranbandi.in/img/pulse-overview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pulse — see what your Mac is doing" />
+  <meta name="twitter:description" content="Live CPU, memory, disk and network speed in plain English. Free for macOS 14 or later." />
+  <meta name="twitter:image" content="https://kiranbandi.in/img/pulse-overview.jpg" />
+  <link rel="icon" href="img/pulse-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.dataset.theme = t;
+      document.documentElement.classList.add("js");
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.content = t === "light" ? "#fafafa" : "#0a0a0a";
+    })();
+  </script>
+</head>
+<body>
+  <a href="#why" class="skip">Skip to content</a>
+
+  <div class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" class="brand">Kiran Bandi</a>
+      <div class="links" id="navLinks">
+        <a href="index.html#work" class="link">← Portfolio</a>
+        <a href="#why" class="link">Why Pulse</a>
+        <a href="#screenshots" class="link">Screenshots</a>
+        <a href="#install" class="link">Install</a>
+      </div>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle light / dark theme"><span class="t-sun">☀️</span><span class="t-moon">🌙</span></button>
+      <a href="#install" class="btn btn-primary nav-cta">Install</a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <header class="page-hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="app-title reveal">
+              <img src="img/pulse-icon.png" alt="Pulse app icon" width="76" height="76" />
+              <div><h1>Pulse</h1><div class="mono">macOS · Swift · SwiftUI</div></div>
+            </div>
+            <p class="tagline reveal">See whether your Mac is healthy, which app is slowing it down, and how fast your internet is.</p>
+            <p class="copy reveal">Pulse is a friendlier Activity Monitor. It explains CPU, memory, disk and network speed in plain English, from the app, the menu bar, or a desktop widget. It only reads system statistics, so it never quits or changes anything.</p>
+            <div class="hero-cta reveal">
+              <a href="#install" class="btn btn-primary">Install in one command</a>
+              <a href="https://github.com/Kiranbandi02/pulse/releases/latest/download/Pulse.zip" class="btn btn-ghost">Download .zip</a>
+            </div>
+            <ul class="proof reveal">
+              <li>Free</li>
+              <li>macOS 14+</li>
+              <li>Read-only</li>
+              <li>Open source</li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <div class="win full"><div class="win-bar"><i></i><i></i><i></i></div><img src="img/pulse-overview.jpg" alt="Pulse overview: health summary, processor, memory, network and disk cards" width="1200" height="1058" /></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- WHY -->
+    <section id="why">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div><div class="eyebrow">Why Pulse</div><h2>The same Mac, in words you can use</h2></div>
+          <p>For the moment you open Activity Monitor and still don’t know what to do next.</p>
+        </div>
+        <div class="compare">
+          <div class="card compare-card reveal">
+            <div class="eyebrow">Activity Monitor</div>
+            <h3>The numbers</h3>
+            <ul>
+              <li>CPU, memory and energy as raw figures</li>
+              <li>You decide what memory pressure means</li>
+              <li>Live internet speed is easy to miss</li>
+            </ul>
+          </div>
+          <div class="card compare-card compare-pulse reveal">
+            <div class="eyebrow">Pulse</div>
+            <h3>The answer</h3>
+            <ul>
+              <li>A one-line verdict, such as “Everything looks healthy”</li>
+              <li>Which app is using the CPU or memory</li>
+              <li>Download and upload speed, in MB/s or Mbps</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features">
+      <div class="container">
+        <div class="sec-head reveal"><div><div class="eyebrow">Features</div><h2>What it does</h2></div></div>
+        <div class="grid-3">
+          <div class="card feat reveal"><div class="ico">✅</div><h3>Health at a glance</h3><p>A one-line verdict — “Everything looks healthy” or “Memory is getting tight” — and, when something is wrong, which app is responsible.</p></div>
+          <div class="card feat reveal"><div class="ico">⚡</div><h3>Live network speed</h3><p>Download and upload speed, a 3-minute graph, session peaks and data totals. Switch between MB/s and Mbps to compare with your internet plan.</p></div>
+          <div class="card feat reveal"><div class="ico">🧩</div><h3>Desktop widgets</h3><p>Small, medium and large widgets show processor, memory, disk, battery and network speed without opening the app.</p></div>
+          <div class="card feat reveal"><div class="ico">📊</div><h3>Menu bar readout</h3><p>Download stacked above upload in the menu bar, plus a quick panel with CPU, memory and disk rings and your busiest apps.</p></div>
+          <div class="card feat reveal"><div class="ico">🧠</div><h3>Explains, not just measures</h3><p>Memory is split into “Apps / Locked by macOS / Compressed / Cached / Free” with a sentence on what each means. Common system processes are described in plain words.</p></div>
+          <div class="card feat reveal"><div class="ico">🔒</div><h3>Read-only by design</h3><p>No kill or quit buttons, no background services, no data leaves your Mac. It can look, but it can’t touch.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREENSHOTS -->
+    <section id="screenshots">
+      <div class="container">
+        <div class="sec-head reveal"><div><div class="eyebrow">Screenshots</div><h2>A closer look</h2></div><p class="tap-hint">Swipe through the screens · tap one to enlarge.</p></div>
+        <div class="shots">
+          <figure class="reveal"><a href="img/pulse-network.jpg" target="_blank"><div class="win full"><div class="win-bar"><i></i><i></i><i></i></div><img src="img/pulse-network.jpg" alt="Network page with live download and upload speed graph" width="1400" height="1028" loading="lazy" /></div></a><figcaption><b>Network.</b> Live speed, a 3-minute graph, peaks, and data used since you opened the app and since your Mac restarted.</figcaption></figure>
+          <figure class="reveal"><a href="img/pulse-processor.jpg" target="_blank"><div class="win full"><div class="win-bar"><i></i><i></i><i></i></div><img src="img/pulse-processor.jpg" alt="Processor page with usage split, load average and per-core bars" width="1400" height="1535" loading="lazy" /></div></a><figcaption><b>Processor.</b> Work done by your apps versus macOS itself, load average explained, and a bar for every core.</figcaption></figure>
+          <figure class="reveal"><a href="img/pulse-memory.jpg" target="_blank"><div class="win full"><div class="win-bar"><i></i><i></i><i></i></div><img src="img/pulse-memory.jpg" alt="Memory page with breakdown bar and plain-English legend" width="1400" height="1428" loading="lazy" /></div></a><figcaption><b>Memory.</b> Where your RAM is going, with memory pressure and swap explained in one sentence each.</figcaption></figure>
+          <figure class="reveal"><a href="img/pulse-processes.jpg" target="_blank"><div class="win full"><div class="win-bar"><i></i><i></i><i></i></div><img src="img/pulse-processes.jpg" alt="Searchable process list with app icons and descriptions" width="1400" height="903" loading="lazy" /></div></a><figcaption><b>Processes.</b> Browser and editor helper processes are combined under their app, and system services say what they do.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTALL -->
+    <section id="install">
+      <div class="container">
+        <div class="sec-head reveal"><div><div class="eyebrow">Install</div><h2>Install Pulse in a minute</h2></div><p>Free for macOS 14 or later. No account, and nothing leaves your Mac.</p></div>
+        <div class="card install reveal">
+          <div class="step"><div class="step-n">1</div><div>
+            <h3>Paste this into Terminal</h3>
+            <div class="code">curl -fsSL https://raw.githubusercontent.com/Kiranbandi02/pulse/main/install.sh | bash<button class="copy-btn" data-copy="curl -fsSL https://raw.githubusercontent.com/Kiranbandi02/pulse/main/install.sh | bash">Copy</button></div>
+            <p>Downloads the latest release, installs it into <code>/Applications</code> and opens it. Needs macOS 14 or later.</p>
+          </div></div>
+          <div class="step"><div class="step-n">2</div><div>
+            <h3>Add the widget</h3>
+            <p>Right-click the desktop → <em>Edit Widgets</em> → <em>System Pulse</em>, then pick small, medium or large.</p>
+          </div></div>
+          <div class="step"><div class="step-n">3</div><div>
+            <h3>Uninstall any time</h3>
+            <div class="code">curl -fsSL https://raw.githubusercontent.com/Kiranbandi02/pulse/main/install.sh | bash -s -- --uninstall<button class="copy-btn" data-copy="curl -fsSL https://raw.githubusercontent.com/Kiranbandi02/pulse/main/install.sh | bash -s -- --uninstall">Copy</button></div>
+          </div></div>
+          <p class="fine">Pulse is ad-hoc signed rather than notarized, so the one-line installer above is the smoothest route. If you download the zip in a browser instead, macOS will ask you to right-click the app and choose <em>Open</em> the first time. You can also build it from source with just the Xcode Command Line Tools: <code>./build.sh install</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNDER THE HOOD -->
+    <section id="under-the-hood">
+      <div class="container">
+        <div class="sec-head reveal"><div><div class="eyebrow">Engineering</div><h2>Under the hood</h2></div></div>
+        <div class="grid-2">
+          <div class="card tile reveal"><h3>Measured the way Activity Monitor does</h3>
+            <ul class="list">
+              <li><b>CPU</b> from per-core tick counters (<code>host_processor_info</code>).</li>
+              <li><b>Memory</b> from <code>host_statistics64</code>, using Activity Monitor’s own definitions of App, Wired, Compressed and Cached.</li>
+              <li><b>Per-process figures</b> from <code>proc_pid_rusage</code> — the physical footprint macOS itself reports.</li>
+              <li><b>Disk and battery</b> through IOKit.</li>
+            </ul></div>
+          <div class="card tile reveal"><h3>Accurate network numbers</h3>
+            <ul class="list">
+              <li>Reads <b>64-bit interface counters</b> from the routing socket (<code>NET_RT_IFLIST2</code>). The common <code>getifaddrs</code> counters are 32-bit and wrap around every 4 GB, which would show false spikes on fast connections.</li>
+              <li>Counts physical links only, so a VPN tunnel isn’t counted twice.</li>
+            </ul></div>
+          <div class="card tile reveal"><h3>Light on your Mac</h3>
+            <ul class="list">
+              <li>Uses roughly 4–5% of a single core with the window open.</li>
+              <li>The costly process scan pauses when no Pulse window is on screen; the menu bar speed only needs a ~6&nbsp;ms system sample each second.</li>
+              <li>Root-owned processes (like <code>WindowServer</code>) can’t be read through libproc, so they’re filled in via the system’s setuid <code>ps</code> — still strictly read-only.</li>
+            </ul></div>
+          <div class="card tile reveal"><h3>Trade-offs I made on purpose</h3>
+            <ul class="list">
+              <li><b>No per-app network usage.</b> Prototyping it with <code>nettop</code> cost about 1.3 CPU cores continuously — too heavy for a monitor — so I removed it.</li>
+              <li><b>Not on the App Store.</b> The sandbox it requires would block reading other processes’ stats, which is the core feature.</li>
+              <li><b>Built without Xcode.</b> A single <code>build.sh</code> compiles a universal (Apple Silicon + Intel) binary, assembles the app and widget extension, and signs them.</li>
+            </ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section>
+      <div class="container">
+        <div class="card cta reveal">
+          <h2>Try Pulse on your Mac</h2>
+          <p>One command installs the latest release into Applications and opens it. The source is on GitHub if you want to read it first.</p>
+          <div class="row-btn">
+            <a href="#install" class="btn btn-primary">Install Pulse</a>
+            <a href="https://github.com/Kiranbandi02/pulse" target="_blank" rel="noreferrer" class="btn btn-ghost">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <span>© 2025 Kiran Bandi</span>
+      <div>
+        <a href="https://github.com/Kiranbandi02" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kiranbandi07/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="mailto:bandikiranbabu315@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      document.getElementById("themeToggle").addEventListener("click", function () {
+        var next = root.dataset.theme === "dark" ? "light" : "dark";
+        root.dataset.theme = next; localStorage.setItem("theme", next);
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.content = next === "light" ? "#fafafa" : "#0a0a0a";
+      });
+
+      /* mobile menu */
+      var navWrap = document.querySelector(".nav-wrap"), menuBtn = document.getElementById("menuBtn");
+      function setMenu(open) { navWrap.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); menuBtn.textContent = open ? "✕" : "☰"; }
+      menuBtn.addEventListener("click", function () { setMenu(!navWrap.classList.contains("open")); });
+      document.querySelectorAll("#navLinks a").forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+      addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+      addEventListener("resize", function () { if (innerWidth > 700) setMenu(false); });
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { threshold: 0.1 });
+      document.querySelectorAll(".reveal").forEach(function (el, i) { el.style.transitionDelay = (i % 3) * 60 + "ms"; io.observe(el); });
+
+      function scrollToHash() {
+        var id = decodeURIComponent((location.hash || "").slice(1));
+        var el = id && document.getElementById(id);
+        if (el) el.scrollIntoView();
+      }
+      window.addEventListener("load", scrollToHash);
+      window.addEventListener("hashchange", scrollToHash);
+
+      document.querySelectorAll(".copy-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var text = btn.getAttribute("data-copy");
+          var done = function () { btn.textContent = "Copied ✓"; setTimeout(function () { btn.textContent = "Copy"; }, 1600); };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () {});
+          else {
+            var ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta);
+            ta.select(); try { document.execCommand("copy"); done(); } catch (e) {} document.body.removeChild(ta);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
